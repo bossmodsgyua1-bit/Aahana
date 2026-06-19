@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aahana ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fce4ec, #f8bbd0, #e1bee7);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #4a148c;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Container styles */
+        .main-container {
+            width: 90%;
+            max-width: 450px;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(74, 20, 140, 0.15);
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: all 0.5s ease;
+        }
+
+        /* Login Section */
+        #login-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        #login-section h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #ec407a;
+        }
+
+        input[type="password"] {
+            padding: 15px;
+            border: 2px solid #e1bee7;
+            border-radius: 50px;
+            font-size: 1rem;
+            outline: none;
+            text-align: center;
+            color: #4a148c;
+            transition: border-color 0.3s;
+        }
+
+        input[type="password"]:focus {
+            border-color: #ec407a;
+        }
+
+        button {
+            padding: 15px;
+            background: linear-gradient(135deg, #ec407a, #d81b60);
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 5px 15px rgba(236, 64, 122, 0.3);
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #d81b60, #ec407a);
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(1px);
+        }
+
+        #error-msg {
+            color: #d32f2f;
+            font-size: 0.9rem;
+            margin-top: -10px;
+            display: none;
+        }
+
+        /* Content Section - initially hidden */
+        #content-section {
+            display: none;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+
+        /* Profile Circle */
+        .profile-circle {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin: 0 auto 30px auto;
+            border: 8px solid #f8bbd0;
+            box-shadow: 0 8px 25px rgba(74, 20, 140, 0.2);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Animated Title */
+        .aahana-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            margin: 0 0 25px 0;
+            background: linear-gradient(135deg, #6200ea, #ec407a, #d81b60, #6200ea);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientText 5s ease infinite, pulseTitle 2s ease-in-out infinite;
+            position: relative;
+            display: inline-block;
+        }
+
+        .aahana-title::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(to right, #ec407a, #6200ea);
+            border-radius: 2px;
+        }
+
+        @keyframes gradientText {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes pulseTitle {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+
+        /* Message Styles */
+        .love-message {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 300;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #4a148c;
+            padding: 0 10px;
+            margin-bottom: 20px;
+        }
+
+        .love-message strong {
+            font-weight: 600;
+            color: #d81b60;
+        }
+
+        .sign-off {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2rem;
+            color: #ec407a;
+            margin-top: 30px;
+            animation: signOffPulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes signOffPulse {
+            0%, 100% { transform: scale(1) rotate(-3deg); }
+            50% { transform: scale(1.1) rotate(3deg); }
+        }
+
+        /* Show/Hide Classes */
+        .show {
+            display: block !important;
+            opacity: 1 !important;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Login Section -->
+        <div id="login-section">
+            <h2>Welcome ✨</h2>
+            <p style="color: #6a1b9a;">Only for you, Aahana</p>
+            <input type="password" id="password-input" placeholder="••••••••">
+            <p id="error-msg">Incorrect password. Please try again 💖</p>
+            <button onclick="checkPassword()">LOGIN AND READ</button>
+        </div>
+
+        <!-- Content Section -->
+        <div id="content-section">
+            <div class="profile-circle">
+                <!-- Updated Image Link -->
+                <img src="https://faint-blush-faao3ycy.edgeone.app/FB_IMG_1781848339640.jpg" alt="Aahana"> 
+            </div>
+            
+            <h1 class="aahana-title">AAHANA 🎀</h1>
+
+            <div class="love-message">
+                <p><strong>AAHANA MAI TUMHE LIKE KRTA HU OR AAHANA I LOVE YOU AAHANA MUJHE TUM BOHOT TIME SE PASAND THI PR BTA NHI PATA THA</strong></p>
+            </div>
+
+            <p class="sign-off">AAHANA I LOVE YOU 💖💖🎀</p>
+        </div>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const passwordInput = document.getElementById('password-input').value;
+            const errorMsg = document.getElementById('error-msg');
+            const loginSection = document.getElementById('login-section');
+            const contentSection = document.getElementById('content-section');
+
+            if (passwordInput === 'aahana1100') {
+                errorMsg.style.display = 'none';
+                loginSection.classList.add('hidden');
+                contentSection.classList.add('show');
+            } else {
+                errorMsg.style.display = 'block';
+                document.getElementById('password-input').value = ''; 
+            }
+        }
+
+        document.getElementById('password-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                checkPassword();
+            }
+        });
+    </script>
+</body>
+</html>
